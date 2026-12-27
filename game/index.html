@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CraftVoxel · 在线游玩</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div id="game"></div>
+
+  <!-- 准星 -->
+  <div id="crosshair">+</div>
+
+  <!-- 快捷栏 -->
+  <div id="hud">
+    <div id="hotbar"></div>
+    <div id="curblock"></div>
+  </div>
+
+  <!-- 进入提示 -->
+  <div id="intro">
+    <div class="panel">
+      <h1>CraftVoxel</h1>
+      <p class="sub">开源体素沙盒 · 浏览器原型</p>
+      <ul class="help">
+        <li><b>W A S D</b> 移动　<b>空格</b> 跳跃　<b>Shift</b> 疾跑</li>
+        <li><b>鼠标</b> 视角　<b>左键</b> 破坏方块　<b>右键</b> 放置方块</li>
+        <li><b>1–7</b> 切换方块　<b>Shift+R</b> 重置世界</li>
+      </ul>
+      <button id="startBtn">点击进入游戏</button>
+      <p class="tip">按 Esc 释放鼠标；进度自动保存在本机浏览器。</p>
+    </div>
+  </div>
+
+  <!-- 优先使用内置离线引擎；仓库未内置时回退到 CDN -->
+  <script src="lib/three.min.js"></script>
+  <script>
+    if (typeof THREE === 'undefined') {
+      document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"><\/script>');
+    }
+  </script>
+  <script src="main.js"></script>
+</body>
+</html>
