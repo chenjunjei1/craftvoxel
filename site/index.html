@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CraftVoxel · 开源免费的 Python 体素沙盒游戏</title>
+  <meta name="description" content="CraftVoxel 是一个用 Python 编写的开源体素沙盒原型：第一人称挖掘与放置方块，程序化地形，本地自动存档，永久免费。" />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><span class="cube-logo"></span> CraftVoxel</a>
+      <nav class="links">
+        <a href="#features">特性</a>
+        <a href="#controls">操作</a>
+        <a href="#download">运行</a>
+        <a href="https://github.com/chenjunjei1/craftvoxel" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <h1>搭一座属于你<br />自己的<span class="green">方块世界</span></h1>
+        <p class="lead">
+          CraftVoxel 是一个用 Python 编写的开源体素沙盒游戏原型。第一人称探索、挖方块、盖房子，
+          源码清晰易读，本地自动存档，永久免费。
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="https://github.com/chenjunjei1/craftvoxel" target="_blank" rel="noopener">查看源码</a>
+          <a class="btn ghost" href="#download">如何运行</a>
+        </div>
+        <p class="mini">MIT 协议 · 永久免费 · 源码公开 · 无广告无内购</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="voxel v1"></div>
+        <div class="voxel v2"></div>
+        <div class="voxel v3"></div>
+        <div class="voxel v4"></div>
+        <div class="voxel v5"></div>
+        <div class="ground"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <h2 class="sec-title">游戏特性</h2>
+      <div class="grid">
+        <div class="card"><div class="ico">⛏️</div><h3>破坏与放置</h3><p>左键挖掘任意方块，右键把选中的方块放回去，随心改造地形与建筑。</p></div>
+        <div class="card"><div class="ico">🏔️</div><h3>程序化地形</h3><p>出生在起伏的丘陵之间，随机生长的树木点缀其中。</p></div>
+        <div class="card"><div class="ico">🧱</div><h3>7 种方块</h3><p>草、泥土、石头、沙子、木头、树叶、木板，数字键 1–7 快速切换。</p></div>
+        <div class="card"><div class="ico">💾</div><h3>本地自动存档</h3><p>改动自动保存在本机，关掉再打开世界还在；Shift+R 可重置。</p></div>
+        <div class="card"><div class="ico">🐍</div><h3>纯 Python</h3><p>基于 Ursina 引擎，源码结构清晰，方便学习、修改和二次开发。</p></div>
+        <div class="card"><div class="ico">📖</div><h3>完全开源</h3><p>全部源码以 MIT 协议公开，欢迎学习、修改与贡献。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="controls">
+    <div class="wrap">
+      <h2 class="sec-title">操作说明</h2>
+      <div class="controls-table">
+        <div class="row"><span class="key">W A S D</span><span>前后左右移动</span></div>
+        <div class="row"><span class="key">空格</span><span>跳跃</span></div>
+        <div class="row"><span class="key">鼠标</span><span>转动视角</span></div>
+        <div class="row"><span class="key">左键</span><span>破坏方块</span></div>
+        <div class="row"><span class="key">右键</span><span>放置方块</span></div>
+        <div class="row"><span class="key">1 – 7</span><span>切换手持方块</span></div>
+        <div class="row"><span class="key">Shift + R</span><span>重置世界</span></div>
+        <div class="row"><span class="key">Esc</span><span>释放鼠标指针</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="download">
+    <div class="wrap download">
+      <h2 class="sec-title">运行方式</h2>
+      <div class="dl-cards">
+        <div class="dl-card">
+          <h3>从源码运行</h3>
+          <p>安装 Python 3.10+，执行 <code>pip install -r requirements.txt</code> 后 <code>python main.py</code>。</p>
+          <a class="btn primary" href="https://github.com/chenjunjei1/craftvoxel" target="_blank" rel="noopener">获取源码</a>
+        </div>
+        <div class="dl-card">
+          <h3>Windows 一键启动</h3>
+          <p>下载源码后双击 <code>run.bat</code>，脚本自动安装依赖并启动游戏。</p>
+        </div>
+        <div class="dl-card">
+          <h3>打包成 exe</h3>
+          <p>可用 PyInstaller 打包单文件程序；仓库附带 Inno Setup 脚本生成标准安装包。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© 2026 CraftVoxel · 基于 MIT 协议开源</p>
+      <p class="disclaimer">
+        本项目为独立的体素沙盒学习原型，与 Mojang Studios、Microsoft 及《Minecraft》无任何隶属或授权关系；
+        站内未使用其官方素材、名称或商标。
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
