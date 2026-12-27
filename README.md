@@ -47,6 +47,16 @@ npx serve .
 - **便携包**：`game/`、`css/` 加启动脚本压缩为 zip，解压双击即玩。
 - **Windows 安装程序**：用 Inno Setup 6 编译 `installer/CraftVoxel.iss` 生成 `.exe`。
 
+## 🌐 在线部署（GitHub Pages）
+
+仓库根目录 `index.html` 即官网，`game/` 为在线游玩页。开启 Pages 后即可公开访问：
+
+1. 仓库 **Settings → Pages**
+2. **Source** 选 `Deploy from a branch`，分支选 `main`，目录选 `/ (root)`，保存
+3. 约一分钟后访问 `https://<用户名>.github.io/craftvoxel/`
+
+安装包 zip 可在 **Releases → Draft a new release** 中作为附件上传，供访客下载。
+
 ## 🗂️ 目录结构
 
 ```
